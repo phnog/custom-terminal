@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "SessionStart":       [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "SessionEnd":         [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "UserPromptSubmit":   [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "PreToolUse":         [{ "matcher": "*", "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "PostToolUse":        [{ "matcher": "*", "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "PostToolUseFailure": [{ "matcher": "*", "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "PermissionRequest":  [{ "matcher": "*", "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "PermissionDenied":   [{ "matcher": "*", "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "Notification":       [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "SubagentStart":      [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "SubagentStop":       [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "Stop":               [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "TaskCompleted":      [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }],
+    "PreCompact":         [{ "hooks": [{ "type": "command", "command": "sh $HOME/Documents/my_terminal/hooks/logger.sh" }] }]
+  }
+}

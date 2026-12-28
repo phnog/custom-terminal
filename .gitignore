@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Xcode: estado pessoal da interface e builds
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
